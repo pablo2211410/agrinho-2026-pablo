@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AgroCity 2070</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        💙 AgroCity 2070
+    </div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#missoes">Missões</a>
+        <a href="#painel">Painel</a>
+        <a href="#resultadoFinal">Resultado</a>
+    </nav>
+
+</header>
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <h1>
+            A Cidade do Futuro<br>
+            Está em Suas Mãos
+        </h1>
+
+        <p>
+            Tome decisões para equilibrar agricultura,
+            economia e meio ambiente.
+        </p>
+
+        <button onclick="iniciarSimulacao()">
+            Começar Simulação
+        </button>
+
+    </div>
+
+</section>
+
+<section class="introducao">
+
+    <h2>
+        Sua Missão
+    </h2>
+
+    <p>
+        Você será responsável por AgroCity 2070.
+        Cada decisão afetará sustentabilidade,
+        água, economia e felicidade da população.
+    </p>
+
+</section>
+
+<section class="missoes" id="missoes">
+
+    <h2>
+        Missões da Cidade
+    </h2>
+
+    <div class="card-container">
+
+        <!-- MISSÃO 1 -->
+        <div class="card">
+
+            <h3>🌧️ Seca na Região</h3>
+
+            <p>
+                A cidade está sofrendo com pouca água.
+                O que fazer?
+            </p>
+
+            <button onclick="boaEscolha(
+            'Excelente decisão! A irrigação inteligente reduziu desperdícios e protegeu os rios.',
+            15,10,10,15)">
+                Irrigação Inteligente
+            </button>
+
+            <button class="ruim"
+            onclick="escolhaRuim(
+            'Má decisão! O desperdício reduziu recursos hídricos.',
+            -10,-5,-8,-15)">
+                Usar água sem controle
+            </button>
+
+        </div>
+
+        <!-- MISSÃO 2 -->
+        <div class="card">
+
+            <h3>🐛 Praga na Plantação</h3>
+
+            <p>
+                Como combater a praga?
+            </p>
+
+            <button onclick="boaEscolha(
+            'Boa escolha! O controle sustentável protegeu plantações e o solo.',
+            15,12,8,10)">
+                Controle Sustentável
+            </button>
+
+            <button class="ruim"
+            onclick="escolhaRuim(
+            'Muito agrotóxico prejudicou solo e rios.',
+            -10,-5,-8,-12)">
+                Excesso de Químicos
+            </button>
+
+        </div>
+
+        <!-- MISSÃO 3 -->
+        <div class="card">
+
+            <h3>⚡ Energia da Cidade</h3>
+
+            <p>
+                Qual energia utilizar?
+            </p>
+
+            <button onclick="boaEscolha(
+            'Energia limpa diminuiu poluição e melhorou a qualidade do ar.',
+            20,10,10,8)">
+                Energia Solar
+            </button>
+
+            <button class="ruim"
+            onclick="escolhaRuim(
+            'A poluição aumentou devido a combustíveis poluentes.',
+            -12,-5,-6,-10)">
+                Energia Poluente
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="feedback">
+
+    <h2>
+        Relatório da Cidade
+    </h2>
+
+    <p id="explicacao">
+        Faça escolhas para ver o impacto.
+    </p>
+
+</section>
+
+<section class="painel" id="painel">
+
+    <h2>
+        Painel da Cidade
+    </h2>
+
+    <div class="painel-grid">
+
+        <div class="box">
+            <h3>Sustentabilidade</h3>
+            <div class="barra">
+                <div id="sustBar"></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3>Economia</h3>
+            <div class="barra">
+                <div id="ecoBar"></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3>População</h3>
+            <div class="barra">
+                <div id="popBar"></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3>Água</h3>
+            <div class="barra">
+                <div id="aguaBar"></div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="resultado" id="resultadoFinal">
+
+    <h2>
+        Resultado Final
+    </h2>
+
+    <button onclick="resultadoFinal()">
+        Ver Resultado
+    </button>
+
+    <h3 id="resultadoTexto"></h3>
+
+</section>
+
+<footer>
+    Projeto Agrinho 2026 |
+    AgroCity 2070 💙
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
